@@ -72,25 +72,25 @@
         "@vueuse/core": "^14.4.0",
         "@vueuse/motion": "^3.0.3",
         "deepmerge": "^4.3.1",
-        "unhead": "^2.1.17"
+        "unhead": "^2.1.19"
     },
     "devDependencies": {
-        "@iconify/vue": "^5.0.4",
-        "@tailwindcss/vite": "^4.3.3",
+        "@iconify/vue": "^5.0.6",
+        "@tailwindcss/vite": "^4.3.5",
         "@types/node": "^20.19.43",
-        "@vitejs/plugin-vue": "^6.0.10",
-        "@vue/test-utils": "^2.5.1",
+        "@vitejs/plugin-vue": "^6.1.2",
+        "@vue/test-utils": "^2.6.0",
         "@vue/tsconfig": "^0.9.1",
         "concurrently": "^9.2.5",
         "jsdom": "^29.1.1",
-        "rollup-plugin-visualizer": "^7.1.1",
-        "sass-embedded": "^1.106.1",
-        "tailwindcss": "^4.3.3",
-        "tsc-alias": "^1.9.8",
+        "rollup-plugin-visualizer": "^7.3.0",
+        "sass-embedded": "^1.109.0",
+        "tailwindcss": "^4.3.5",
+        "tsc-alias": "^1.9.13",
         "typescript": "^6.0.3",
-        "vite": "^8.3.5",
-        "vue": "^3.5.44",
-        "vue-router": "^5.4.0",
-        "vue-tsc": "^3.3.13"
+        "vite": "^8.4.6",
+        "vue": "^3.5.48",
+        "vue-router": "^5.7.7",
+        "vue-tsc": "^3.4.5"
     }
 }

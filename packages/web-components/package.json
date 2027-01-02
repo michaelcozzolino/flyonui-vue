@@ -55,18 +55,18 @@
         "flyonui-vue": "workspace:*"
     },
     "devDependencies": {
-        "@tailwindcss/cli": "^4.3.3",
+        "@tailwindcss/cli": "^4.3.5",
         "@types/node": "^20.19.43",
-        "@types/react": "^19.3.0",
-        "@vue/test-utils": "^2.5.1",
+        "@types/react": "^19.3.4",
+        "@vue/test-utils": "^2.6.0",
         "@vue/tsconfig": "^0.9.1",
         "concurrently": "^9.2.5",
         "esbuild": "^0.28.2",
         "jsdom": "^29.1.1",
-        "tsc-alias": "^1.9.8",
+        "tsc-alias": "^1.9.13",
         "typescript": "^6.0.3",
-        "vite": "^8.3.5",
-        "vue": "^3.5.44",
-        "vue-tsc": "^3.3.13"
+        "vite": "^8.4.6",
+        "vue": "^3.5.48",
+        "vue-tsc": "^3.4.5"
     }
 }
